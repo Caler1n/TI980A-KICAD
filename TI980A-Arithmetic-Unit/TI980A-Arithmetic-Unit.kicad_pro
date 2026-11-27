@@ -437,7 +437,7 @@
         "uuid": "4b9c7c83-00d3-42c3-8b3f-6fc1a0aef9e2"
       }
     ],
-    "used_designators": "#PWR377-942,U247-488,R87-179,C5-6",
+    "used_designators": "#PWR1-945,U1-489,J1-2,R1-181,C1-6,XA7\\-P1-2,AX08\\-CTP1-2,CTP1-2,XA8\\-P1-2",
     "variants": []
   },
   "sheets": [
@@ -448,10 +448,6 @@
     [
       "a7b801e9-43c5-46ce-a4bc-23b9d52dc092",
       "Arithmetic Board 1"
-    ],
-    [
-      "b95201c4-3064-4325-9734-071f4bac84c1",
-      "Interrupt Logic AU1"
     ],
     [
       "254afd1a-58c3-42ae-8ce1-4243124b5f6b",
