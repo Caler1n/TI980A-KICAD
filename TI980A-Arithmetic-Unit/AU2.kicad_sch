@@ -37268,16 +37268,6 @@
 	)
 	(wire
 		(pts
-			(xy 320.04 781.05) (xy 330.2 781.05)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "41913d50-8435-40dd-a725-046bee1aa1e2")
-	)
-	(wire
-		(pts
 			(xy 1064.26 784.86) (xy 1070.61 784.86)
 		)
 		(stroke
@@ -44528,16 +44518,6 @@
 	)
 	(wire
 		(pts
-			(xy 320.04 781.05) (xy 320.04 783.59)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "74dbfb55-3220-4c04-a3bb-6dec7c1a9f19")
-	)
-	(wire
-		(pts
 			(xy 180.34 502.92) (xy 227.33 502.92)
 		)
 		(stroke
@@ -45248,7 +45228,7 @@
 	)
 	(wire
 		(pts
-			(xy 289.56 786.13) (xy 294.64 786.13)
+			(xy 289.56 783.59) (xy 294.64 783.59)
 		)
 		(stroke
 			(width 0)
@@ -56608,7 +56588,7 @@
 	)
 	(wire
 		(pts
-			(xy 309.88 783.59) (xy 320.04 783.59)
+			(xy 309.88 781.05) (xy 330.2 781.05)
 		)
 		(stroke
 			(width 0)
@@ -58808,7 +58788,7 @@
 	)
 	(wire
 		(pts
-			(xy 289.56 781.05) (xy 294.64 781.05)
+			(xy 289.56 778.51) (xy 294.64 778.51)
 		)
 		(stroke
 			(width 0)
@@ -78277,7 +78257,7 @@
 		(uuid "796ec2f5-cc16-4722-977d-98fc79b84d4a")
 	)
 	(label "ENDMSC"
-		(at 318.77 783.59 180)
+		(at 318.77 781.05 180)
 		(effects
 			(font
 				(size 1.27 1.27)
@@ -82907,7 +82887,7 @@
 		(uuid "9ea4b0a2-9aea-43ec-a901-25c89d94c678")
 	)
 	(label "~{IR13}"
-		(at 289.56 781.05 0)
+		(at 289.56 778.51 0)
 		(effects
 			(font
 				(size 1.27 1.27)
@@ -92017,7 +91997,7 @@
 		(uuid "e81ee8f9-7ab6-42b9-9f3a-92b88bba54aa")
 	)
 	(label "R50"
-		(at 289.56 786.13 0)
+		(at 289.56 783.59 0)
 		(effects
 			(font
 				(size 1.27 1.27)
@@ -125450,7 +125430,7 @@
 	)
 	(symbol
 		(lib_id "74xx:7400")
-		(at 302.26 783.59 0)
+		(at 302.26 781.05 0)
 		(unit 1)
 		(body_style 1)
 		(exclude_from_sim no)
@@ -125460,7 +125440,7 @@
 		(dnp no)
 		(uuid "3f2fd881-6605-442f-b3df-7dd41bb74f22")
 		(property "Reference" "U304"
-			(at 302.2517 774.7 0)
+			(at 302.2517 772.16 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -125471,7 +125451,7 @@
 			)
 		)
 		(property "Value" "74H00N"
-			(at 302.2517 777.24 0)
+			(at 302.2517 774.7 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -125481,7 +125461,7 @@
 			)
 		)
 		(property "Footprint" ""
-			(at 302.26 783.59 0)
+			(at 302.26 781.05 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -125492,7 +125472,7 @@
 			)
 		)
 		(property "Datasheet" "http://www.ti.com/lit/gpn/sn7400"
-			(at 302.26 783.59 0)
+			(at 302.26 781.05 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -125503,7 +125483,7 @@
 			)
 		)
 		(property "Description" "quad 2-input NAND gate"
-			(at 302.26 783.59 0)
+			(at 302.26 781.05 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -125514,7 +125494,7 @@
 			)
 		)
 		(property "Location" "AU2 Column 8 Row 18"
-			(at 302.26 774.7 0)
+			(at 302.26 772.16 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
